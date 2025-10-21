@@ -14,7 +14,13 @@ TARGET_SCREEN_WIDTH := 720
 # Overlay
 PRODUCT_PACKAGES += \
     FrameworkResFlame \
-    SystemUIResFlame
+    SettingsProviderResFlamePoco \
+    SettingsProviderResFlameRedmi \
+    SettingsProviderResFlameRedmiCN \
+    SystemUIResFlame \
+    WifiResFlamePoco \
+    WifiResFlameRedmi \
+    WifiResFlameRedmiCN
 
 # Rootdir
 PRODUCT_COPY_FILES += \
