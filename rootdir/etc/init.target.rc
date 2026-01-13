@@ -67,8 +67,8 @@ on post-fs
     # add misight miev
     chmod 0662 /dev/miev
     restorecon /dev/miev
-    # set RLIMIT_MEMLOCK to 64MB
-    setrlimit 8 67108864 67108864
+    # set RLIMIT_MEMLOCK to 64KB
+    setrlimit 8 65536 65536
     #Execute virtualization manager
     on property:ro.vendor.vm.ssr.enable=
         enable vendor.qvirtservice_rs
