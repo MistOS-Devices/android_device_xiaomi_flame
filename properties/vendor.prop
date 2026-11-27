@@ -1,3 +1,6 @@
 # Fingerprint
 persist.vendor.fingerprint.type=side
 persist.vendor.fingerprint.sensor_location=720|650|110|local:4630946784267042945
+
+# System properties
+ro.product.property_source_order=odm,vendor,product,system_ext,system

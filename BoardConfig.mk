@@ -13,6 +13,7 @@ BOARD_DTBOIMG_PARTITION_SIZE := 24117248
 BOARD_SUPER_PARTITION_SIZE := 7725907968
 
 # Properties
+TARGET_ODM_PROP += $(DEVICE_PATH)/properties/odm.prop
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/properties/vendor.prop
 
 # Recovery
