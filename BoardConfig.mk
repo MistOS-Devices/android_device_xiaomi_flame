@@ -11,6 +11,9 @@ TARGET_SCREEN_DENSITY := 320
 # Recovery
 TARGET_RECOVERY_FSTAB := device/xiaomi/sm4450-common/rootdir/etc/fstab.default
 
+# VINTF
+DEVICE_MANIFEST_RAVELIN_FILES += device/xiaomi/sm4450-common/vintf/manifest_dsds.xml
+
 # Vendor security patch
 VENDOR_SECURITY_PATCH := 2026-06-05
 
