@@ -8,6 +8,10 @@ DEVICE_PATH := device/xiaomi/flame
 # Display
 TARGET_SCREEN_DENSITY := 320
 
+# Partitions
+BOARD_DTBOIMG_PARTITION_SIZE := 24117248
+BOARD_SUPER_PARTITION_SIZE := 7725907968
+
 # Properties
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/properties/vendor.prop
 
